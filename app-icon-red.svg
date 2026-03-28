@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Red hourglass app icon">
+  <defs>
+    <radialGradient id="bgRed" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff6f66"/>
+      <stop offset="58%" stop-color="#e53935"/>
+      <stop offset="100%" stop-color="#b71c1c"/>
+    </radialGradient>
+    <linearGradient id="glassFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff5d8"/>
+      <stop offset="100%" stop-color="#f0dfb2"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <circle cx="256" cy="256" r="240" fill="url(#bgRed)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="184" y="120" width="144" height="26" rx="12" fill="#f6f0d9"/>
+    <rect x="184" y="366" width="144" height="26" rx="12" fill="#f6f0d9"/>
+
+    <path d="M208 146 H304
+             C304 190 281 220 264 238
+             C281 256 304 286 304 330
+             H208
+             C208 286 231 256 248 238
+             C231 220 208 190 208 146 Z"
+          fill="#f6f0d9"/>
+
+    <path d="M222 160 H290
+             C286 189 270 212 256 226
+             C242 212 226 189 222 160 Z"
+          fill="url(#glassFill)"/>
+
+    <path d="M222 316 H290
+             C286 292 271 273 256 258
+             C241 273 226 292 222 316 Z"
+          fill="url(#glassFill)"/>
+
+    <path d="M240 283
+             C250 273 262 271 272 278
+             C265 285 256 291 248 299
+             C243 295 240 289 240 283 Z"
+          fill="#e2bf74"/>
+
+    <circle cx="256" cy="240" r="6" fill="#e2bf74"/>
+  </g>
+</svg>

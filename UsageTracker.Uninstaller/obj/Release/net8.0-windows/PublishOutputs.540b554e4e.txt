@@ -1,0 +1,5 @@
+C:\Users\xxjky\AppData\Local\Temp\UsageTrackerInstaller\uninstaller-publish\UsageTracker.Uninstaller.exe
+C:\Users\xxjky\AppData\Local\Temp\UsageTrackerInstaller\uninstaller-publish\UsageTracker.Uninstaller.dll
+C:\Users\xxjky\AppData\Local\Temp\UsageTrackerInstaller\uninstaller-publish\UsageTracker.Uninstaller.deps.json
+C:\Users\xxjky\AppData\Local\Temp\UsageTrackerInstaller\uninstaller-publish\UsageTracker.Uninstaller.runtimeconfig.json
+C:\Users\xxjky\AppData\Local\Temp\UsageTrackerInstaller\uninstaller-publish\UsageTracker.Uninstaller.pdb

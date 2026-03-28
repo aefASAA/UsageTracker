@@ -1,0 +1,5 @@
+E:\计时器\publish\uninstaller\UsageTracker.Uninstaller.exe
+E:\计时器\publish\uninstaller\UsageTracker.Uninstaller.dll
+E:\计时器\publish\uninstaller\UsageTracker.Uninstaller.deps.json
+E:\计时器\publish\uninstaller\UsageTracker.Uninstaller.runtimeconfig.json
+E:\计时器\publish\uninstaller\UsageTracker.Uninstaller.pdb

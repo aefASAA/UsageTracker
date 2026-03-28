@@ -1,0 +1,14 @@
+E:\计时器\UsageTracker.Uninstaller\bin\Release\net8.0-windows\UsageTracker.Uninstaller.exe
+E:\计时器\UsageTracker.Uninstaller\bin\Release\net8.0-windows\UsageTracker.Uninstaller.deps.json
+E:\计时器\UsageTracker.Uninstaller\bin\Release\net8.0-windows\UsageTracker.Uninstaller.runtimeconfig.json
+E:\计时器\UsageTracker.Uninstaller\bin\Release\net8.0-windows\UsageTracker.Uninstaller.dll
+E:\计时器\UsageTracker.Uninstaller\bin\Release\net8.0-windows\UsageTracker.Uninstaller.pdb
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.GeneratedMSBuildEditorConfig.editorconfig
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.AssemblyInfoInputs.cache
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.AssemblyInfo.cs
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.csproj.CoreCompileInputs.cache
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.dll
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\refint\UsageTracker.Uninstaller.dll
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.pdb
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\UsageTracker.Uninstaller.genruntimeconfig.cache
+E:\计时器\UsageTracker.Uninstaller\obj\Release\net8.0-windows\ref\UsageTracker.Uninstaller.dll

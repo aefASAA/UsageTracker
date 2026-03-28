@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>assets\app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="UsageTracker.Uninstaller\**\*.cs" />
+    <EmbeddedResource Remove="UsageTracker.Uninstaller\**\*" />
+    <None Remove="UsageTracker.Uninstaller\**\*" />
+  </ItemGroup>
+</Project>
